@@ -1,4 +1,3 @@
-// src/components/PlantCard.jsx
 import React from "react";
 
 const PlantCard = ({ plant }) => {
